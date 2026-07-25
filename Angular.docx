@@ -21,3 +21,6 @@ Angular is a powerful frontend JavaScript framework designed for building modern
 - **Regular Updates**: Angular receives updates once or twice a year. While new features and improvements are introduced, upgrades are designed to be smooth and non-disruptive.  
 - **Backward Compatibility**: Version upgrades rarely break existing code, making it easier for developers to adopt new features without major rewrites.  
 
+## Steps to setup Angular project
+- verify node version exists node -v  v24.14.0
+- install angular command line tools npm install -g @angular/Cli
